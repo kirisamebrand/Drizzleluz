@@ -1,0 +1,46 @@
+DRIZZLELUZ - la tua app per il telefono Android
+================================================
+
+Dentro questa cartella ci sono 5 file:
+  index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png
+Servono tutti e 5, insieme.
+
+COSA SERVE
+Per installare l'app come una vera app, i file devono stare su un sito (gratis).
+Ti consiglio GitHub Pages. I passaggi, dal telefono con Chrome:
+
+1) Estrai lo ZIP: nell'app "File" tocca lo zip e scegli "Estrai".
+2) Vai su github.com e crea un account gratuito.
+3) Crea un nuovo "repository": nome  drizzleluz , scegli "Public", poi crealo.
+4) Nel repository scegli "Add file" -> "Upload files" e seleziona i 5 file
+   (non lo zip). Poi tocca "Commit changes".
+   (Se la pagina è difficile da usare, in Chrome apri il menu e attiva "Sito desktop".)
+5) Vai in "Settings" -> "Pages". Sotto "Branch" scegli "main" e la cartella
+   "/ (root)", poi "Save".
+6) Dopo 1-2 minuti il tuo link è:
+       https://IL-TUO-NOME.github.io/drizzleluz/
+7) Apri quel link con Chrome, tocca i tre puntini e scegli
+   "Installa app" (oppure "Aggiungi a schermata Home").
+   Dentro l'app, in Impostazioni, trovi anche il bottone "Installa l'app".
+
+ALTERNATIVA: Netlify (netlify.com/drop) permette di caricare la cartella o lo zip
+e ti dà un link. Serve un account gratuito per tenerlo.
+
+PER AVERE UN FILE APK (facoltativo)
+Quando hai il link, vai su pwabuilder.com, scrivi il link e scegli
+"Package for Android". Ti dà un file da installare.
+
+DOVE STANNO I TUOI DATI
+Nel telefono, dentro l'app. Il link del sito è pubblico, ma chi lo apre
+vede un'app vuota: i tuoi dati non sono sul sito.
+Se cancelli i dati di Chrome o disinstalli l'app, i dati si perdono:
+per questo in Impostazioni c'è "Backup". Ogni tanto tocca "Scarica il backup".
+
+PORTARE I DATI DALL'APP DI CLAUDE
+1) Nell'app di Claude: Impostazioni -> Backup -> "Copia il backup".
+2) Nella nuova app: Impostazioni -> Ripristina -> incolla il testo
+   -> "Ripristina dal testo".
+
+AGGIORNARE L'APP IN FUTURO
+Ti darò un nuovo index.html: caricalo nel repository al posto del vecchio
+("Add file" -> "Upload files"). Apri l'app due volte per vedere la novità.
